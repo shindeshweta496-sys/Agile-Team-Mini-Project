@@ -1,11 +1,10 @@
-# Agile Team Mini Project
+# coffee Management 
 ## Project description
 This project is developed as part of an Agile practical assignment to understand team 
 collaboration and version control.
 ## Team Members
--Student A
--Student B
--Student C
+-shweta shinde
+-bhoomi sonwane
 ## Tools Used
 1 GitHub
 2 Agile Board
