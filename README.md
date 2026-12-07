@@ -7,7 +7,7 @@ collaboration and version control.
 -Student B
 -Student C
 ## Tools Used
-1 Github
+1 GitHub
 2 Agile Board
 3 Markdown
 ## Branching Strategy
