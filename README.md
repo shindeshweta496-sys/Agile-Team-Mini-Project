@@ -10,5 +10,5 @@ collaboration and version control.
 2 Agile Board
 3 Markdown
 ## Branching Strategy
--main:stable code
+-main:stable code 
 -feature branches:individual features 
