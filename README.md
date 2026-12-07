@@ -11,4 +11,4 @@ collaboration and version control.
 3 Markdown
 ## Branching Strategy
 -main:stable code
--feature branches:individual features
+-feature branches:individual features 
